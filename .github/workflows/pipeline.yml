@@ -13,9 +13,9 @@ jobs:
       - name: Checkout del repositorio
         uses: actions/checkout@v3
 
-      - name: Disparar Job en Azure Databricks
-        uses: databricks/run-job@v0
-        with:
-          databricks-host: ${{ secrets.DATABRICKS_HOST }}
-          databricks-token: ${{ secrets.DATABRICKS_TOKEN }}
-          job-id: ${{ secrets.DATABRICKS_JOB_ID }}
+      - name: Disparar Job en Azure Databricks vía API
+        run: |
+          curl -s -X POST "${{ secrets.DATABRICKS_HOST }}/api/2.1/jobs/run-now" \
+          -H "Authorization: Bearer ${{ secrets.DATABRICKS_TOKEN }}" \
+          -H "Content-Type: application/json" \
+          -d "{\"job_id\": ${{ secrets.DATABRICKS_JOB_ID }}}"
