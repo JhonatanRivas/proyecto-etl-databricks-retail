@@ -1,6 +1,6 @@
 # 🚀 Proyecto Data Engineering: ETL Retail End-to-End con Azure Databricks
 
-¡Hola! Bienvenido a mi repositorio. En este proyecto he implementado un pipeline de datos completo (ETL) utilizando la **Arquitectura Medallion** (Raw, Bronze, Silver, Gold) para un caso de uso del sector Retail. 
+Hola Bienvenido a mi repositorio. Soy Jhonatan Rivas, en este proyecto he implementado un pipeline de datos completo (ETL) utilizando la **Arquitectura Medallion** (Raw, Bronze, Silver, Gold) para un caso de uso del sector Retail. 
 
 Como profesional en desarrollo dentro del ecosistema de datos, mi objetivo con este proyecto fue ir más allá de un simple script, construyendo una solución robusta, escalable y automatizada. Para lograrlo, orquesté todo el procesamiento en la nube, apliqué reglas de negocio mediante PySpark, aseguré el gobierno de los datos y automaticé la ejecución del flujo con un entorno CI/CD.
 
