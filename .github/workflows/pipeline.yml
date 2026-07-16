@@ -1,0 +1,21 @@
+name: CI/CD Databricks ETL Pipeline
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  run-databricks-etl:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout del repositorio
+        uses: actions/checkout@v3
+
+      - name: Disparar Job en Azure Databricks
+        uses: databricks/run-job@v0
+        with:
+          databricks-host: ${{ secrets.DATABRICKS_HOST }}
+          databricks-token: ${{ secrets.DATABRICKS_TOKEN }}
+          job-id: ${{ secrets.DATABRICKS_JOB_ID }}
