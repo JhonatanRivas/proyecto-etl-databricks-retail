@@ -54,3 +54,7 @@ He organizado este repositorio siguiendo las mejores prácticas para mantener la
 Para mantener este pipeline operativo, implementé un flujo automatizado. Cada vez que realizo un `push` a la rama `main` de este repositorio, un Workflow de **GitHub Actions** utiliza mis credenciales seguras (guardadas en los *Secrets* de GitHub) para comunicarse con la API de Azure Databricks. 
 
 Esto dispara un *Job* en la nube que ejecuta todo el pipeline en el orden correcto (Preparación -> Ingesta -> Transformación -> Carga -> Seguridad), asegurando que los datos siempre estén actualizados y listos para ser consumidos en Power BI sin intervención manual.
+
+
+<img width="1541" height="625" alt="Arquitectura" src="https://github.com/user-attachments/assets/9fbf7d0b-a089-4204-bcfd-194e2ae06888" />
+
